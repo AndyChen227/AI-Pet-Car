@@ -18,17 +18,25 @@
 
 <a id="motor-power"></a>
 
-## ⚡ Decide before starting: where the motor power comes from
+## ⚡ Where the motor power comes from
 
-> The battery is in the [second batch](../bom/README.md#batch2), so I won't have it yet at this level. Pick one of three options; **not decided yet, not measured either**:
+> The battery is in the [second batch](../bom/README.md#batch2), so I won't have it yet at this level. Of the three options, **A is the pick** (2026-12-28): it's my first build, so safe and simple come first. Not measured yet.
 
 | | Option | Upside | Watch out |
 | :-: | --- | --- | --- |
-| A | The dev board's `5V` pin (i.e. USB power) | Nothing to buy | Motors draw a lot of current at startup and might drag the board into a reboot |
+| **A** | **The dev board's `5V` pin (i.e. USB power)** | Nothing to buy; USB is the only power source | Motors draw a lot of current at startup and might drag the board into a reboot |
 | B | 4×AA battery box (about 6 V) | A good match for 6 V motors; motor and main board power stay separate | Need to buy a battery box; its ground must be tied to the dev board's GND |
 | C | Buy the second batch's 6×AA NiMH cells, charger and box early | I'll need them later anyway; motor and main board power stay separate | At 7.2 V the duty cycle must be limited; its ground must be tied to the dev board's GND |
 
-<sub>Suggestion: try A first (free spinning only, low duty cycle), and switch to B if it reboots.</sub>
+**Three rules for A**, so the board doesn't get dragged into a reboot:
+
+| | What to do | Why |
+| :-: | --- | --- |
+| ① | Raise the duty cycle from low; never jump straight to full | A motor draws the most right when power is applied |
+| ② | Start the two motors one at a time | Starting both together doubles that startup current |
+| ③ | Don't hold the motor shaft with your hand | A stalled motor draws [1.6 A](https://www.pololu.com/product/5160/specs) each (at 6 V), while a computer's USB port usually supplies only [0.5–0.9 A](https://developerhelp.microchip.com/xwiki/bin/view/applications/usb/power-delivery/) |
+
+<sub>If it still reboots at a very low duty cycle, switch to B. The battery (C) waits until [Level 7](7-drive.md), and the startup current on battery power is measured there too.</sub>
 
 ## ✅ Checklist
 
