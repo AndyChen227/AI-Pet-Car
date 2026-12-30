@@ -6,9 +6,9 @@
 
 > **每下一单、每到一件货，就改这一页。** 同一家店的东西凑一单，省运费。
 
-| 📍 现在（2026-12-23） |
+| 📍 现在（2026-12-30） |
 | --- |
-| 第一批已全部下单，手上有的：Pololu 全部、DigiKey 全部。在路上：Adafruit 第二单（主控、屏幕）、Adafruit 补发单（麦克风、功放、面包板、排针）。要用店铺余额 $11.16 再买：喇叭 #3351、练习板 #723（缺货）。要取消：Mouser 整单。还差一根 Micro-USB 线。第二批做到第 5 关快结束时再买。焊接工具先不买，等问完学校能不能焊。<br><sub>这次的两个坑：[显示送达但没收到](../journal/pitfalls/2026-12-21-package-not-received.zh.md)、[预订的主控一拖再拖](../journal/pitfalls/2026-12-21-mouser-backorder.zh.md)</sub> |
+| 第一批已全部下单，手上有的：Pololu 全部、DigiKey 全部、Adafruit 第二单（主控、屏幕）。在路上：Adafruit 补发单（麦克风、功放、面包板、排针）。要用店铺余额 $11.16 再买：喇叭 #3351、练习板 #723（缺货）。要取消：Mouser 整单。还差一根 Micro-USB 线。第二批做到第 5 关快结束时再买。焊接工具先不买，等问完学校能不能焊。<br><sub>这次的两个坑：[显示送达但没收到](../journal/pitfalls/2026-12-21-package-not-received.zh.md)、[预订的主控一拖再拖](../journal/pitfalls/2026-12-21-mouser-backorder.zh.md)</sub> |
 
 | | 在哪买 | 买什么 | 哪天 | 实付 | 备注 |
 | :-: | --- | --- | :-: | --: | --- |
@@ -16,7 +16,7 @@
 | ✅ | **Pololu** | 电机驱动、电机 ×2、编码器线 ×2、电机支架 | 12-03 | $88.72 | 含运费 $6.45、税 $8.47。12-04 发货，USPS Ground Advantage，12-08 到货 |
 | ✅ | **DigiKey** | 跳线 ×2、斜口钳 | 12-03 | $22.32 | 含运费 $4.99、税 $2.13。12-04 发货，USPS Ground Advantage，12-09 到货 |
 | 🟨 | **Mouser** | 主控（预订）、屏幕 | 12-04 | $46.08 | 含运费 $8.49、税 $4.40。屏幕有现货，但整单等主控到齐一起发，预计 12-11 发货，UPS Ground。12-11 官网主控的日期从 12-11 改成「Will Advise」（待定）；12-09、12-12 发邮件问了，都没回。12-16 官网主控日期变成 2027-03-01（Production in Process），屏幕仍有现货但被整单压着。屏幕和主控都改在 Adafruit 买了，**整单要打电话取消**（官网订单页没有取消按钮）。12-17 Mouser 来信问要不要先发现货，别点，不然屏幕会重复 |
-| 🟨 | **Adafruit** | 主控 ESP32-S3-DevKitC-1 WROOM-2 [#5364](https://www.adafruit.com/product/5364)、屏幕 [#4311](https://www.adafruit.com/product/4311) | 12-16 | $52.80 | 含运费 $7.86、税 $5.04，USPS Ground Advantage，12-22 发货。代替 Mouser 那单。Adafruit 提醒圣诞前 USPS 有延误，12-25 前不一定到。主控也是 Micro-USB 口；WROOM-2 的 GPIO47、48 是 1.8 V，屏幕 MOSI 改接 GPIO39，见[细节](details.zh.md#notice) |
+| ✅ | **Adafruit** | 主控 ESP32-S3-DevKitC-1 WROOM-2 [#5364](https://www.adafruit.com/product/5364)、屏幕 [#4311](https://www.adafruit.com/product/4311) | 12-16 | $52.80 | 含运费 $7.86、税 $5.04，USPS Ground Advantage，12-22 发货，12-28 到楼里快递柜，12-30 拿到。代替 Mouser 那单。Adafruit 提醒圣诞前 USPS 有延误，12-25 前不一定到。主控也是 Micro-USB 口；WROOM-2 的 GPIO47、48 是 1.8 V，屏幕 MOSI 改接 GPIO39，见[细节](details.zh.md#notice) |
 | ⬜ | **Amazon** | Micro-USB 数据线 | | | [第 1 关](../plan/1-light.zh.md)就要用。主控到货后再买，要写明能传数据的 |
 | ⬜ | **Pololu** | 第二批：轮子、万向球、降压模块、电池盒 | | | 第 5 关快结束时 |
 | ⬜ | **DigiKey** | 剥线钳；第二批再加电容、电线、助焊剂笔 | | | 剥线钳等第 3 关接编码器线时买 |
